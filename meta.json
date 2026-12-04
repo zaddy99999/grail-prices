@@ -1,0 +1,102 @@
+{
+ "v": 1,
+ "generated_at": "2026-12-04T10:46:34Z",
+ "tcgcsv_updated": "2026-12-03T20:06:15+0000",
+ "scryfall_updated": "2026-12-04T10:06:28.551+00:00",
+ "games": {
+  "pokemon": {
+   "file": "prices/pokemon.json.gz",
+   "sha256": "be6424bc2037c74f1368eba4a9d08b11b11c8ae2c70c4b8c4b8df800b9164bb8",
+   "bytes": 317129,
+   "raw_bytes": 1492647,
+   "cards": 20235,
+   "built_at": "2026-12-03T21:09:05Z"
+  },
+  "mtg": {
+   "file": "prices/mtg.json.gz",
+   "sha256": "e7d1fc89471d7c2310e430d39dc3a9466d1f1b142bdcf6bddfc71de0903e5205",
+   "bytes": 541237,
+   "raw_bytes": 3490724,
+   "cards": 97374,
+   "built_at": "2026-12-04T10:47:04Z"
+  },
+  "onepiece": {
+   "file": "prices/onepiece.json.gz",
+   "sha256": "ceb9c16665bd5b39e01bd752bd18cf2884cdb2d6738e049652ffc23bf95664d3",
+   "bytes": 68663,
+   "raw_bytes": 315713,
+   "cards": 7097,
+   "built_at": "2026-12-03T21:09:22Z"
+  },
+  "lorcana": {
+   "file": "prices/lorcana.json.gz",
+   "sha256": "5eab59071a28303532583ceb31e2941bf814406251860d1877b47858fc8713e9",
+   "bytes": 50135,
+   "raw_bytes": 263588,
+   "cards": 3606,
+   "built_at": "2026-12-03T21:09:25Z"
+  },
+  "yugioh": {
+   "file": "prices/yugioh.json.gz",
+   "sha256": "7f50ba1b9d6afe2c36304ed26d391e21b6c6de33cb6b3c2e78a92403b8344218",
+   "bytes": 499833,
+   "raw_bytes": 2813719,
+   "cards": 46714,
+   "built_at": "2026-12-03T21:10:31Z"
+  },
+  "dbfw": {
+   "file": "prices/dbfw.json.gz",
+   "sha256": "39e92ebbf50f6a42c0acfb3ab66e41c83a02f9477dbc04c7038e361a8f5cad47",
+   "bytes": 44086,
+   "raw_bytes": 210543,
+   "cards": 4322,
+   "built_at": "2026-12-03T21:10:37Z"
+  },
+  "gundam": {
+   "file": "prices/gundam.json.gz",
+   "sha256": "8699524bf0c9ad0d5ade5b292f9e08d224844878fb52900158efbcc25ee48e97",
+   "bytes": 20677,
+   "raw_bytes": 101334,
+   "cards": 2194,
+   "built_at": "2026-12-03T21:10:40Z"
+  },
+  "swu": {
+   "file": "prices/swu.json.gz",
+   "sha256": "38cc9d38bac4d7aee2fc34b7c47ecdde0d2c83cefdc9c26f27fdf08aae9b96cb",
+   "bytes": 93746,
+   "raw_bytes": 465876,
+   "cards": 9504,
+   "built_at": "2026-12-03T21:10:44Z"
+  },
+  "digimon": {
+   "file": "prices/digimon.json.gz",
+   "sha256": "07d57c33f96e8cc55166fcfc598b06da1cdccc272c9e43e74f120bd8a51fc559",
+   "bytes": 83759,
+   "raw_bytes": 404209,
+   "cards": 9296,
+   "built_at": "2026-12-03T21:10:55Z"
+  },
+  "fab": {
+   "file": "prices/fab.json.gz",
+   "sha256": "3a9dbaa768e62ce8d07d6147aa7889fd01f8e8fb7d3bdcb783e1b0ecb0512b0c",
+   "bytes": 144942,
+   "raw_bytes": 793966,
+   "cards": 10428,
+   "built_at": "2026-12-03T21:11:07Z"
+  }
+ },
+ "pokemon_match": {
+  "cards": 20811,
+  "matched": 20264,
+  "rate": 0.9737,
+  "sets": 177,
+  "sets_unmatched": 4,
+  "unmatched_sets_sample": [
+   "bp",
+   "dpp",
+   "fut20",
+   "hsp"
+  ],
+  "priced": 20235
+ }
+}
