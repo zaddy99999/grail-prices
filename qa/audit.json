@@ -1,0 +1,2476 @@
+{
+ "day": "2026-12-12",
+ "pass": true,
+ "failures": [],
+ "warnings": [],
+ "quarantine": [
+  {
+   "game": "pokemon",
+   "id": "base6-10",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 524.5,
+   "detail": "weekly median 7-180d 156.79"
+  },
+  {
+   "game": "pokemon",
+   "id": "base6-107",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 129.98,
+   "detail": "weekly median 7-180d 40.24"
+  },
+  {
+   "game": "pokemon",
+   "id": "base6-109",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 225.0,
+   "detail": "weekly median 7-180d 54.12"
+  },
+  {
+   "game": "pokemon",
+   "id": "base6-29",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 3300.0,
+   "detail": "weekly median 7-180d 975.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "base6-76",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 483.0,
+   "detail": "weekly median 7-180d 135.04"
+  },
+  {
+   "game": "pokemon",
+   "id": "base6-77",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 444.0,
+   "detail": "weekly median 7-180d 94.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "base6-93",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 1000.0,
+   "detail": "weekly median 7-180d 300.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "bw11-17",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 88.15,
+   "detail": "weekly median 7-180d 25.16"
+  },
+  {
+   "game": "pokemon",
+   "id": "bw8-134",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 3010.39,
+   "detail": "weekly median 7-180d 725.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "bwp-BW19",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 90.25,
+   "detail": "weekly median 7-180d 7.22"
+  },
+  {
+   "game": "pokemon",
+   "id": "bwp-BW23",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 22.16,
+   "detail": "weekly median 7-180d 6.16"
+  },
+  {
+   "game": "pokemon",
+   "id": "col1-7",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 142.5,
+   "detail": "weekly median 7-180d 31.10"
+  },
+  {
+   "game": "pokemon",
+   "id": "col1-SL9",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 698.99,
+   "detail": "weekly median 7-180d 225.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp2-35",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 27.92,
+   "detail": "weekly median 7-180d 7.55"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp2-93",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 162.0,
+   "detail": "weekly median 7-180d 43.60"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp4-13",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 40.3,
+   "detail": "weekly median 7-180d 7.23"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp4-79",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 20.09,
+   "detail": "weekly median 7-180d 2.36"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp4-84",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 24.99,
+   "detail": "weekly median 7-180d 6.94"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp5-50",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 45.76,
+   "detail": "weekly median 7-180d 15.19"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp6-101",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 25.15,
+   "detail": "weekly median 7-180d 8.30"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp6-11",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 322.67,
+   "detail": "weekly median 7-180d 103.87"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp6-29",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 139.99,
+   "detail": "weekly median 7-180d 29.34"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp6-31",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 220.0,
+   "detail": "weekly median 7-180d 69.79"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp6-50",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 20.33,
+   "detail": "weekly median 7-180d 6.01"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp6-82",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 89.5,
+   "detail": "weekly median 7-180d 21.82"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp6-86",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 24.93,
+   "detail": "weekly median 7-180d 3.78"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp7-17",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 27.5,
+   "detail": "weekly median 7-180d 4.17"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp7-3",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 105.61,
+   "detail": "weekly median 7-180d 28.54"
+  },
+  {
+   "game": "pokemon",
+   "id": "dp7-56",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 40.0,
+   "detail": "weekly median 7-180d 10.66"
+  },
+  {
+   "game": "pokemon",
+   "id": "dpp-DP28",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 346.97,
+   "detail": "weekly median 7-180d 110.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "dpp-DP33",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 33.79,
+   "detail": "weekly median 7-180d 4.98"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard1-110",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 46.33,
+   "detail": "weekly median 7-180d 14.08"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard1-130",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 29.97,
+   "detail": "weekly median 7-180d 9.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard1-27",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 195.94,
+   "detail": "weekly median 7-180d 65.22"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard1-33",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 81.39,
+   "detail": "weekly median 7-180d 16.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard1-36",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 1649.68,
+   "detail": "weekly median 7-180d 165.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard1-4",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 96.21,
+   "detail": "weekly median 7-180d 400.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard1-6",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 105.0,
+   "detail": "weekly median 7-180d 465.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard1-79",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 47.5,
+   "detail": "weekly median 7-180d 13.36"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard2-108",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 449.99,
+   "detail": "weekly median 7-180d 133.87"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard2-114",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 200.0,
+   "detail": "weekly median 7-180d 34.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard2-141",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 90.0,
+   "detail": "weekly median 7-180d 14.66"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard2-29",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 200.0,
+   "detail": "weekly median 7-180d 60.21"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard2-54",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 150.0,
+   "detail": "weekly median 7-180d 38.75"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard2-72",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 199.99,
+   "detail": "weekly median 7-180d 55.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard2-85",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 129.99,
+   "detail": "weekly median 7-180d 37.66"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard2-88",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 255.0,
+   "detail": "weekly median 7-180d 54.07"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard2-H11",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 1571.99,
+   "detail": "weekly median 7-180d 399.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard3-149",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 250.0,
+   "detail": "weekly median 7-180d 900.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard3-78",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 295.0,
+   "detail": "weekly median 7-180d 69.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ecard3-H18",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 250.0,
+   "detail": "weekly median 7-180d 76.28"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex1-30",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 35.49,
+   "detail": "weekly median 7-180d 10.21"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex1-37",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 34.99,
+   "detail": "weekly median 7-180d 6.77"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex1-41",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 71.41,
+   "detail": "weekly median 7-180d 14.66"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex10-17",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 784.91,
+   "detail": "weekly median 7-180d 100.46"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex10-21",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 266.66,
+   "detail": "weekly median 7-180d 78.50"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex10-27",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 285.0,
+   "detail": "weekly median 7-180d 42.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex10-56",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 74.99,
+   "detail": "weekly median 7-180d 20.34"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex11-9",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 1118.96,
+   "detail": "weekly median 7-180d 240.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex13-22",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 499.99,
+   "detail": "weekly median 7-180d 109.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex13-65",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 15.31,
+   "detail": "weekly median 7-180d 50.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex13-77",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 14.91,
+   "detail": "weekly median 7-180d 65.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex14-29",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 96.97,
+   "detail": "weekly median 7-180d 23.45"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex14-34",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 150.0,
+   "detail": "weekly median 7-180d 48.11"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex16-13",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 21.1,
+   "detail": "weekly median 7-180d 3.98"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex16-57",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 429.99,
+   "detail": "weekly median 7-180d 71.33"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex2-7",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 130.99,
+   "detail": "weekly median 7-180d 42.79"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex2-84",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 46.29,
+   "detail": "weekly median 7-180d 13.25"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex3-36",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 78.45,
+   "detail": "weekly median 7-180d 23.44"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex3-53",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 20.0,
+   "detail": "weekly median 7-180d 6.48"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex4-25",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 28.28,
+   "detail": "weekly median 7-180d 4.96"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex4-31",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 26.67,
+   "detail": "weekly median 7-180d 8.08"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex4-48",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 35.45,
+   "detail": "weekly median 7-180d 8.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex4-51",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 57.24,
+   "detail": "weekly median 7-180d 7.27"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex4-66",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 45.0,
+   "detail": "weekly median 7-180d 10.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex4-89",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 1299.99,
+   "detail": "weekly median 7-180d 199.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex5-17",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 26.34,
+   "detail": "weekly median 7-180d 5.51"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex5-56",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 28.18,
+   "detail": "weekly median 7-180d 6.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex6-113",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 328.99,
+   "detail": "weekly median 7-180d 94.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex6-19",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 45.15,
+   "detail": "weekly median 7-180d 9.97"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex6-52",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 169.06,
+   "detail": "weekly median 7-180d 30.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex7-104",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 2999.99,
+   "detail": "weekly median 7-180d 594.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex7-12",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 65.0,
+   "detail": "weekly median 7-180d 5.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex7-13",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 83.99,
+   "detail": "weekly median 7-180d 26.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex7-3",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 104.79,
+   "detail": "weekly median 7-180d 31.35"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex7-4",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 139.99,
+   "detail": "weekly median 7-180d 45.94"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex7-51",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 267.15,
+   "detail": "weekly median 7-180d 68.03"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex7-57",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 100.0,
+   "detail": "weekly median 7-180d 29.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex7-75",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 150.0,
+   "detail": "weekly median 7-180d 45.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex7-76",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 399.99,
+   "detail": "weekly median 7-180d 114.78"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex8-101",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 250.0,
+   "detail": "weekly median 7-180d 75.51"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex8-18",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 243.14,
+   "detail": "weekly median 7-180d 47.77"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex8-24",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 43.24,
+   "detail": "weekly median 7-180d 12.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex8-28",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 118.57,
+   "detail": "weekly median 7-180d 28.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex8-52",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 36.0,
+   "detail": "weekly median 7-180d 11.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex8-64",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 275.0,
+   "detail": "weekly median 7-180d 84.17"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex8-8",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 299.5,
+   "detail": "weekly median 7-180d 98.69"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex9-29",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 66.75,
+   "detail": "weekly median 7-180d 19.19"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex9-44",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 28.28,
+   "detail": "weekly median 7-180d 8.62"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex9-52",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 102.33,
+   "detail": "weekly median 7-180d 30.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex9-60",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 599.99,
+   "detail": "weekly median 7-180d 65.76"
+  },
+  {
+   "game": "pokemon",
+   "id": "ex9-68",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 34.78,
+   "detail": "weekly median 7-180d 11.08"
+  },
+  {
+   "game": "pokemon",
+   "id": "hgss1-123",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 499.99,
+   "detail": "weekly median 7-180d 143.77"
+  },
+  {
+   "game": "pokemon",
+   "id": "hgss1-94",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 23.75,
+   "detail": "weekly median 7-180d 4.40"
+  },
+  {
+   "game": "pokemon",
+   "id": "hgss2-17",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 35.0,
+   "detail": "weekly median 7-180d 6.70"
+  },
+  {
+   "game": "pokemon",
+   "id": "hgss2-19",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 34.32,
+   "detail": "weekly median 7-180d 7.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "hgss2-36",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 34.41,
+   "detail": "weekly median 7-180d 8.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "hgss2-85",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 200.0,
+   "detail": "weekly median 7-180d 62.15"
+  },
+  {
+   "game": "pokemon",
+   "id": "hgss3-17",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 78.5,
+   "detail": "weekly median 7-180d 24.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "hgss3-74",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 49.99,
+   "detail": "weekly median 7-180d 8.38"
+  },
+  {
+   "game": "pokemon",
+   "id": "hgss4-32",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 65.98,
+   "detail": "weekly median 7-180d 17.80"
+  },
+  {
+   "game": "pokemon",
+   "id": "hgss4-41",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 49.99,
+   "detail": "weekly median 7-180d 9.65"
+  },
+  {
+   "game": "pokemon",
+   "id": "hgss4-58",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 20.48,
+   "detail": "weekly median 7-180d 6.38"
+  },
+  {
+   "game": "pokemon",
+   "id": "hsp-HGSS01",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 148.65,
+   "detail": "weekly median 7-180d 47.03"
+  },
+  {
+   "game": "pokemon",
+   "id": "hsp-HGSS02",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 485.99,
+   "detail": "weekly median 7-180d 100.30"
+  },
+  {
+   "game": "pokemon",
+   "id": "hsp-HGSS11",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 129.67,
+   "detail": "weekly median 7-180d 34.55"
+  },
+  {
+   "game": "pokemon",
+   "id": "mcd16-6",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 55.23,
+   "detail": "weekly median 7-180d 14.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "neo1-5",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 503.94,
+   "detail": "weekly median 7-180d 118.32"
+  },
+  {
+   "game": "pokemon",
+   "id": "neo4-9",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 169.69,
+   "detail": "weekly median 7-180d 593.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "np-17",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 77.75,
+   "detail": "weekly median 7-180d 19.37"
+  },
+  {
+   "game": "pokemon",
+   "id": "np-8",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 155.79,
+   "detail": "weekly median 7-180d 46.94"
+  },
+  {
+   "game": "pokemon",
+   "id": "pl1-45",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 29.99,
+   "detail": "weekly median 7-180d 4.55"
+  },
+  {
+   "game": "pokemon",
+   "id": "pl2-46",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 21.98,
+   "detail": "weekly median 7-180d 4.56"
+  },
+  {
+   "game": "pokemon",
+   "id": "pl2-79",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 36.26,
+   "detail": "weekly median 7-180d 5.39"
+  },
+  {
+   "game": "pokemon",
+   "id": "pl3-31",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 31.7,
+   "detail": "weekly median 7-180d 119.99"
+  },
+  {
+   "game": "pokemon",
+   "id": "pl3-8",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 317.38,
+   "detail": "weekly median 7-180d 71.84"
+  },
+  {
+   "game": "pokemon",
+   "id": "pl4-1",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 478.6,
+   "detail": "weekly median 7-180d 55.44"
+  },
+  {
+   "game": "pokemon",
+   "id": "pl4-24",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 32.92,
+   "detail": "weekly median 7-180d 2.30"
+  },
+  {
+   "game": "pokemon",
+   "id": "pl4-72",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 45.0,
+   "detail": "weekly median 7-180d 5.00"
+  },
+  {
+   "game": "pokemon",
+   "id": "pop1-3",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 435.42,
+   "detail": "weekly median 7-180d 117.42"
+  },
+  {
+   "game": "pokemon",
+   "id": "pop5-2",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 394.75,
+   "detail": "weekly median 7-180d 95.15"
+  },
+  {
+   "game": "pokemon",
+   "id": "ru1-12",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 2997.81,
+   "detail": "weekly median 7-180d 280.48"
+  },
+  {
+   "game": "onepiece",
+   "id": "op-483176",
+   "v": "foil",
+   "reason": "stuck_spike",
+   "value": 19.0,
+   "detail": "weekly median 7-180d 63.16"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-156230",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 50.0,
+   "detail": "weekly median 7-180d 9.63"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-200199",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 319.76,
+   "detail": "weekly median 7-180d 40.86"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-201497",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 83.47,
+   "detail": "weekly median 7-180d 4.63"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-215692",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 7.94,
+   "detail": "weekly median 7-180d 24.74"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-22331",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 31.87,
+   "detail": "weekly median 7-180d 9.84"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-22335",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 87.17,
+   "detail": "weekly median 7-180d 20.91"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-22539",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 69.74,
+   "detail": "weekly median 7-180d 2.53"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-22720",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 40.0,
+   "detail": "weekly median 7-180d 12.33"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-246237",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 74.99,
+   "detail": "weekly median 7-180d 19.07"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-25338",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 21.24,
+   "detail": "weekly median 7-180d 3.62"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-25716",
+   "v": "unlimited",
+   "reason": "one_day_spike",
+   "value": 39.27,
+   "detail": "weekly median 7-180d 7.02"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-25803",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 19.0,
+   "detail": "weekly median 7-180d 59.99"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-26004",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 1.43,
+   "detail": "weekly median 7-180d 29.60"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-26291",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 399.9,
+   "detail": "weekly median 7-180d 92.34"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-26337",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 279.85,
+   "detail": "weekly median 7-180d 899.97"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-26574",
+   "v": "limited",
+   "reason": "stuck_spike",
+   "value": 21.26,
+   "detail": "weekly median 7-180d 5.48"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-26693",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 299.0,
+   "detail": "weekly median 7-180d 93.84"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-32226",
+   "v": "limited",
+   "reason": "stuck_spike",
+   "value": 29.98,
+   "detail": "weekly median 7-180d 9.35"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-33065",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 0.2,
+   "detail": "weekly median 7-180d 24.85"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-33677",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 52.5,
+   "detail": "weekly median 7-180d 10.09"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-33736",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 52.42,
+   "detail": "weekly median 7-180d 11.98"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-34591",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 5.02,
+   "detail": "weekly median 7-180d 31.91"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-452540",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 149.99,
+   "detail": "weekly median 7-180d 20.00"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-476635",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 24.98,
+   "detail": "weekly median 7-180d 3.00"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-478829",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 2.94,
+   "detail": "weekly median 7-180d 25.00"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-496815",
+   "v": "limited",
+   "reason": "stuck_spike",
+   "value": 26.89,
+   "detail": "weekly median 7-180d 8.80"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-57792",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 43.14,
+   "detail": "weekly median 7-180d 134.81"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-58740",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 3.72,
+   "detail": "weekly median 7-180d 38.57"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-58813",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 28.0,
+   "detail": "weekly median 7-180d 4.98"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-60097",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 26.97,
+   "detail": "weekly median 7-180d 7.83"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-637088",
+   "v": "limited",
+   "reason": "stuck_spike",
+   "value": 30.0,
+   "detail": "weekly median 7-180d 110.95"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-708869",
+   "v": "unlimited",
+   "reason": "one_day_spike",
+   "value": 8.01,
+   "detail": "weekly median 7-180d 30.00"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-77368",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 29.99,
+   "detail": "weekly median 7-180d 6.11"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-77717",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 30.0,
+   "detail": "weekly median 7-180d 7.75"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-80335",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 6.99,
+   "detail": "weekly median 7-180d 23.00"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-80529",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 20.0,
+   "detail": "weekly median 7-180d 5.84"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-80559",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 40.0,
+   "detail": "weekly median 7-180d 9.55"
+  },
+  {
+   "game": "yugioh",
+   "id": "ygo-94920",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 26.47,
+   "detail": "weekly median 7-180d 1.95"
+  },
+  {
+   "game": "dbfw",
+   "id": "dbfw-641327",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 40.0,
+   "detail": "weekly median 7-180d 7.22"
+  },
+  {
+   "game": "dbfw",
+   "id": "dbfw-641336",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 23.87,
+   "detail": "weekly median 7-180d 7.75"
+  },
+  {
+   "game": "dbfw",
+   "id": "dbfw-663217",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 28.81,
+   "detail": "weekly median 7-180d 8.90"
+  },
+  {
+   "game": "dbfw",
+   "id": "dbfw-663251",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 30.0,
+   "detail": "weekly median 7-180d 9.22"
+  },
+  {
+   "game": "dbfw",
+   "id": "dbfw-678747",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 4.03,
+   "detail": "weekly median 7-180d 25.00"
+  },
+  {
+   "game": "swu",
+   "id": "swu-657039",
+   "v": "foil",
+   "reason": "stuck_spike",
+   "value": 8.8,
+   "detail": "weekly median 7-180d 50.99"
+  },
+  {
+   "game": "swu",
+   "id": "swu-657070",
+   "v": "foil",
+   "reason": "stuck_spike",
+   "value": 20.58,
+   "detail": "weekly median 7-180d 5.00"
+  },
+  {
+   "game": "swu",
+   "id": "swu-661812",
+   "v": "foil",
+   "reason": "stuck_spike",
+   "value": 23.63,
+   "detail": "weekly median 7-180d 297.00"
+  },
+  {
+   "game": "swu",
+   "id": "swu-661817",
+   "v": "foil",
+   "reason": "stuck_spike",
+   "value": 30.79,
+   "detail": "weekly median 7-180d 150.00"
+  },
+  {
+   "game": "swu",
+   "id": "swu-661835",
+   "v": "foil",
+   "reason": "stuck_spike",
+   "value": 39.59,
+   "detail": "weekly median 7-180d 136.22"
+  },
+  {
+   "game": "digimon",
+   "id": "dg-243810",
+   "v": "foil",
+   "reason": "stuck_spike",
+   "value": 20.0,
+   "detail": "weekly median 7-180d 4.88"
+  },
+  {
+   "game": "digimon",
+   "id": "dg-542959",
+   "v": "foil",
+   "reason": "stuck_spike",
+   "value": 4.76,
+   "detail": "weekly median 7-180d 22.77"
+  },
+  {
+   "game": "fab",
+   "id": "fab-225013",
+   "v": "1stEditionColdFoil",
+   "reason": "stuck_spike",
+   "value": 1593.99,
+   "detail": "weekly median 7-180d 187.99"
+  },
+  {
+   "game": "fab",
+   "id": "fab-225688",
+   "v": "1stEditionColdFoil",
+   "reason": "stuck_spike",
+   "value": 1499.89,
+   "detail": "weekly median 7-180d 10.00"
+  },
+  {
+   "game": "fab",
+   "id": "fab-476380",
+   "v": "rainbowFoil",
+   "reason": "stuck_spike",
+   "value": 8.22,
+   "detail": "weekly median 7-180d 27.79"
+  },
+  {
+   "game": "fab",
+   "id": "fab-584725",
+   "v": "rainbowFoil",
+   "reason": "stuck_spike",
+   "value": 14.99,
+   "detail": "weekly median 7-180d 53.84"
+  },
+  {
+   "game": "fab",
+   "id": "fab-606702",
+   "v": "coldFoil",
+   "reason": "stuck_spike",
+   "value": 11.41,
+   "detail": "weekly median 7-180d 36.52"
+  },
+  {
+   "game": "fab",
+   "id": "fab-664623",
+   "v": "coldFoil",
+   "reason": "stuck_spike",
+   "value": 17.09,
+   "detail": "weekly median 7-180d 72.07"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-572246",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 45.5,
+   "detail": "weekly median 7-180d 14.99"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-574435",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 30.02,
+   "detail": "weekly median 7-180d 9.65"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-576213",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 36.0,
+   "detail": "weekly median 7-180d 4.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-576262",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 6.5,
+   "detail": "weekly median 7-180d 35.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-576306",
+   "v": "unlimitedHolofoil",
+   "reason": "stuck_spike",
+   "value": 29.0,
+   "detail": "weekly median 7-180d 149.99"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-576433",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 30.0,
+   "detail": "weekly median 7-180d 8.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-577017",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 20.0,
+   "detail": "weekly median 7-180d 5.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-578287",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 40.76,
+   "detail": "weekly median 7-180d 8.91"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-578515",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 39.99,
+   "detail": "weekly median 7-180d 10.85"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-587790",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 10.0,
+   "detail": "weekly median 7-180d 60.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-598304",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 249.99,
+   "detail": "weekly median 7-180d 43.77"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-598852",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 47.99,
+   "detail": "weekly median 7-180d 8.62"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-601106",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 1.96,
+   "detail": "weekly median 7-180d 25.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-601371",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 38.87,
+   "detail": "weekly median 7-180d 8.50"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-601841",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 22.5,
+   "detail": "weekly median 7-180d 5.83"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-601869",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 30.0,
+   "detail": "weekly median 7-180d 8.65"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-603003",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 20.0,
+   "detail": "weekly median 7-180d 4.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-603033",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 100.0,
+   "detail": "weekly median 7-180d 25.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-603853",
+   "v": "unlimitedHolofoil",
+   "reason": "stuck_spike",
+   "value": 54.99,
+   "detail": "weekly median 7-180d 320.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-605055",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 39.99,
+   "detail": "weekly median 7-180d 7.65"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-605533",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 55.97,
+   "detail": "weekly median 7-180d 10.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-605675",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 94.49,
+   "detail": "weekly median 7-180d 14.99"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-605704",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 182.5,
+   "detail": "weekly median 7-180d 60.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-605804",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 35.0,
+   "detail": "weekly median 7-180d 11.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-605859",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 175.0,
+   "detail": "weekly median 7-180d 19.99"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-605888",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 25.22,
+   "detail": "weekly median 7-180d 3.50"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-605911",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 49.99,
+   "detail": "weekly median 7-180d 11.25"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-605981",
+   "v": "unlimitedHolofoil",
+   "reason": "stuck_spike",
+   "value": 50.0,
+   "detail": "weekly median 7-180d 9.99"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-606047",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 50.0,
+   "detail": "weekly median 7-180d 150.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-606795",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 29.0,
+   "detail": "weekly median 7-180d 6.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-606805",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 29.98,
+   "detail": "weekly median 7-180d 2.50"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-606981",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 69.99,
+   "detail": "weekly median 7-180d 22.76"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-607049",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 48.0,
+   "detail": "weekly median 7-180d 13.38"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-607057",
+   "v": "unlimitedHolofoil",
+   "reason": "stuck_spike",
+   "value": 29.99,
+   "detail": "weekly median 7-180d 7.25"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-607158",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 2.8,
+   "detail": "weekly median 7-180d 25.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-607160",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 2.5,
+   "detail": "weekly median 7-180d 20.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-607911",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 170.59,
+   "detail": "weekly median 7-180d 46.97"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-608207",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 28.15,
+   "detail": "weekly median 7-180d 3.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-608403",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 6.6,
+   "detail": "weekly median 7-180d 25.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-608422",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 39.0,
+   "detail": "weekly median 7-180d 7.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-608699",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 39.99,
+   "detail": "weekly median 7-180d 8.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-608718",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 25.0,
+   "detail": "weekly median 7-180d 1.99"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-608753",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 72.5,
+   "detail": "weekly median 7-180d 19.47"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-608847",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 20.0,
+   "detail": "weekly median 7-180d 4.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-609020",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 275.1,
+   "detail": "weekly median 7-180d 39.99"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-609165",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 57.5,
+   "detail": "weekly median 7-180d 14.99"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-609375",
+   "v": "unlimitedHolofoil",
+   "reason": "stuck_spike",
+   "value": 29.99,
+   "detail": "weekly median 7-180d 4.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-611335",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 35.0,
+   "detail": "weekly median 7-180d 7.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-611337",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 25.99,
+   "detail": "weekly median 7-180d 6.02"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-611343",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 49.99,
+   "detail": "weekly median 7-180d 10.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-611351",
+   "v": "unlimitedHolofoil",
+   "reason": "stuck_spike",
+   "value": 44.99,
+   "detail": "weekly median 7-180d 6.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-611543",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 6.49,
+   "detail": "weekly median 7-180d 20.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-611551",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 20.0,
+   "detail": "weekly median 7-180d 6.38"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-611557",
+   "v": "unlimitedHolofoil",
+   "reason": "stuck_spike",
+   "value": 27.99,
+   "detail": "weekly median 7-180d 4.99"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-611638",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 44.0,
+   "detail": "weekly median 7-180d 7.63"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-611775",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 30.0,
+   "detail": "weekly median 7-180d 4.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-612256",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 100.0,
+   "detail": "weekly median 7-180d 300.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-612390",
+   "v": "unlimitedHolofoil",
+   "reason": "stuck_spike",
+   "value": 24.0,
+   "detail": "weekly median 7-180d 8.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-612397",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 46.14,
+   "detail": "weekly median 7-180d 11.99"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-612446",
+   "v": "unlimitedHolofoil",
+   "reason": "stuck_spike",
+   "value": 200.0,
+   "detail": "weekly median 7-180d 60.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-612496",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 30.1,
+   "detail": "weekly median 7-180d 8.49"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-612870",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 195.0,
+   "detail": "weekly median 7-180d 50.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613003",
+   "v": "unlimitedHolofoil",
+   "reason": "stuck_spike",
+   "value": 79.99,
+   "detail": "weekly median 7-180d 17.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613081",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 65.0,
+   "detail": "weekly median 7-180d 19.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613287",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 35.0,
+   "detail": "weekly median 7-180d 2.25"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613400",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 29.99,
+   "detail": "weekly median 7-180d 4.99"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613425",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 25.0,
+   "detail": "weekly median 7-180d 2.38"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613438",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 29.0,
+   "detail": "weekly median 7-180d 4.16"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613442",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 60.0,
+   "detail": "weekly median 7-180d 12.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613470",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 90.0,
+   "detail": "weekly median 7-180d 30.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613473",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 30.0,
+   "detail": "weekly median 7-180d 4.99"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613480",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 99.0,
+   "detail": "weekly median 7-180d 30.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613483",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 99.99,
+   "detail": "weekly median 7-180d 17.25"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613485",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 199.99,
+   "detail": "weekly median 7-180d 49.99"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613497",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 28.0,
+   "detail": "weekly median 7-180d 4.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613522",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 64.99,
+   "detail": "weekly median 7-180d 4.96"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613573",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 28.34,
+   "detail": "weekly median 7-180d 6.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-613626",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 49.99,
+   "detail": "weekly median 7-180d 15.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-614508",
+   "v": "1stEdition",
+   "reason": "stuck_spike",
+   "value": 120.0,
+   "detail": "weekly median 7-180d 35.00"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-617224",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 200.0,
+   "detail": "weekly median 7-180d 33.78"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-617444",
+   "v": "normal",
+   "reason": "stuck_spike",
+   "value": 118.22,
+   "detail": "weekly median 7-180d 27.98"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-635282",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 9.79,
+   "detail": "weekly median 7-180d 84.99"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-637210",
+   "v": "holofoil",
+   "reason": "stuck_spike",
+   "value": 0.47,
+   "detail": "weekly median 7-180d 32.27"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-658364",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 69.99,
+   "detail": "weekly median 7-180d 15.33"
+  }
+ ],
+ "spotcheck": [
+  {
+   "id": "gym2-73",
+   "class": "unverified",
+   "variant": null,
+   "feed": null,
+   "tcgplayer": null,
+   "tcgplayer_pid": null,
+   "our_pid": 85715,
+   "tcgplayer_product": null,
+   "our_product": "Giovanni's Magikarp"
+  },
+  {
+   "id": "gym2-74",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 2.47,
+   "tcgplayer": 2.47,
+   "tcgplayer_pid": 85717,
+   "our_pid": 85717,
+   "tcgplayer_product": "Giovanni's Meowth (74)",
+   "our_product": "Giovanni's Meowth (74)"
+  },
+  {
+   "id": "gym2-75",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 1.04,
+   "tcgplayer": 1.04,
+   "tcgplayer_pid": 85720,
+   "our_pid": 85720,
+   "tcgplayer_product": "Giovanni's Nidoran F",
+   "our_product": "Giovanni's Nidoran F"
+  },
+  {
+   "id": "gym2-76",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 1.34,
+   "tcgplayer": 1.34,
+   "tcgplayer_pid": 85721,
+   "our_pid": 85721,
+   "tcgplayer_product": "Giovanni's Nidoran M",
+   "our_product": "Giovanni's Nidoran M"
+  },
+  {
+   "id": "gym2-77",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 1.16,
+   "tcgplayer": 1.16,
+   "tcgplayer_pid": 86507,
+   "our_pid": 86507,
+   "tcgplayer_product": "Koga's Ekans",
+   "our_product": "Koga's Ekans"
+  },
+  {
+   "id": "gym2-78",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 1.11,
+   "tcgplayer": 1.11,
+   "tcgplayer_pid": 86509,
+   "our_pid": 86509,
+   "tcgplayer_product": "Koga's Grimer",
+   "our_product": "Koga's Grimer"
+  },
+  {
+   "id": "gym2-79",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 1.08,
+   "tcgplayer": 1.08,
+   "tcgplayer_pid": 86512,
+   "our_pid": 86512,
+   "tcgplayer_product": "Koga's Koffing (79)",
+   "our_product": "Koga's Koffing (79)"
+  },
+  {
+   "id": "gym2-8",
+   "class": "unverified",
+   "variant": null,
+   "feed": null,
+   "tcgplayer": null,
+   "tcgplayer_pid": null,
+   "our_pid": 85724,
+   "tcgplayer_product": null,
+   "our_product": "Giovanni's Persian"
+  },
+  {
+   "id": "gym2-80",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 1.02,
+   "tcgplayer": 1.02,
+   "tcgplayer_pid": 86517,
+   "our_pid": 86517,
+   "tcgplayer_product": "Koga's Pidgey (80)",
+   "our_product": "Koga's Pidgey (80)"
+  },
+  {
+   "id": "gym2-81",
+   "class": "unverified",
+   "variant": null,
+   "feed": null,
+   "tcgplayer": null,
+   "tcgplayer_pid": null,
+   "our_pid": 86518,
+   "tcgplayer_product": null,
+   "our_product": "Koga's Tangela"
+  },
+  {
+   "id": "gym2-82",
+   "class": "unverified",
+   "variant": null,
+   "feed": null,
+   "tcgplayer": null,
+   "tcgplayer_pid": null,
+   "our_pid": 86519,
+   "tcgplayer_product": null,
+   "our_product": "Koga's Weedle"
+  },
+  {
+   "id": "gym2-83",
+   "class": "unverified",
+   "variant": null,
+   "feed": null,
+   "tcgplayer": null,
+   "tcgplayer_pid": null,
+   "our_pid": 86521,
+   "tcgplayer_product": null,
+   "our_product": "Koga's Zubat"
+  },
+  {
+   "id": "gym2-84",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 11.59,
+   "tcgplayer": 11.59,
+   "tcgplayer_pid": 86860,
+   "our_pid": 86860,
+   "tcgplayer_product": "Lt. Surge's Pikachu",
+   "our_product": "Lt. Surge's Pikachu"
+  },
+  {
+   "id": "gym2-85",
+   "class": "unverified",
+   "variant": null,
+   "feed": null,
+   "tcgplayer": null,
+   "tcgplayer_pid": null,
+   "our_pid": 86866,
+   "tcgplayer_product": null,
+   "our_product": "Lt. Surge's Rattata"
+  },
+  {
+   "id": "gym2-86",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 0.89,
+   "tcgplayer": 0.89,
+   "tcgplayer_pid": 86872,
+   "our_pid": 86872,
+   "tcgplayer_product": "Lt. Surge's Voltorb",
+   "our_product": "Lt. Surge's Voltorb"
+  },
+  {
+   "id": "gym2-87",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 2.61,
+   "tcgplayer": 2.61,
+   "tcgplayer_pid": 87533,
+   "our_pid": 87533,
+   "tcgplayer_product": "Misty's Horsea",
+   "our_product": "Misty's Horsea"
+  },
+  {
+   "id": "gym2-88",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 4.3,
+   "tcgplayer": 4.3,
+   "tcgplayer_pid": 87534,
+   "our_pid": 87534,
+   "tcgplayer_product": "Misty's Magikarp",
+   "our_product": "Misty's Magikarp"
+  },
+  {
+   "id": "gym2-89",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 2.29,
+   "tcgplayer": 2.29,
+   "tcgplayer_pid": 87536,
+   "our_pid": 87536,
+   "tcgplayer_product": "Misty's Poliwag",
+   "our_product": "Misty's Poliwag"
+  },
+  {
+   "id": "gym2-9",
+   "class": "match",
+   "variant": "unlimitedHolofoil",
+   "feed": 33.24,
+   "tcgplayer": 33.24,
+   "tcgplayer_pid": 86505,
+   "our_pid": 86505,
+   "tcgplayer_product": "Koga's Beedrill",
+   "our_product": "Koga's Beedrill"
+  },
+  {
+   "id": "gym2-90",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 7.57,
+   "tcgplayer": 7.57,
+   "tcgplayer_pid": 87540,
+   "our_pid": 87540,
+   "tcgplayer_product": "Misty's Psyduck",
+   "our_product": "Misty's Psyduck"
+  },
+  {
+   "id": "gym2-91",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 1.08,
+   "tcgplayer": 1.08,
+   "tcgplayer_pid": 87544,
+   "our_pid": 87544,
+   "tcgplayer_product": "Misty's Seel",
+   "our_product": "Misty's Seel"
+  },
+  {
+   "id": "gym2-92",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 1.89,
+   "tcgplayer": 1.89,
+   "tcgplayer_pid": 87548,
+   "our_pid": 87548,
+   "tcgplayer_product": "Misty's Staryu",
+   "our_product": "Misty's Staryu"
+  },
+  {
+   "id": "gym2-93",
+   "class": "unverified",
+   "variant": null,
+   "feed": null,
+   "tcgplayer": null,
+   "tcgplayer_pid": null,
+   "our_pid": 88864,
+   "tcgplayer_product": null,
+   "our_product": "Sabrina's Abra (93)"
+  },
+  {
+   "id": "gym2-94",
+   "class": "unverified",
+   "variant": null,
+   "feed": null,
+   "tcgplayer": null,
+   "tcgplayer_pid": null,
+   "our_pid": 88865,
+   "tcgplayer_product": null,
+   "our_product": "Sabrina's Abra (94)"
+  },
+  {
+   "id": "gym2-95",
+   "class": "match",
+   "variant": "unlimited",
+   "feed": 1.26,
+   "tcgplayer": 1.26,
+   "tcgplayer_pid": 88868,
+   "our_pid": 88868,
+   "tcgplayer_product": "Sabrina's Drowzee",
+   "our_product": "Sabrina's Drowzee"
+  }
+ ],
+ "spot_summary": {
+  "match": 17,
+  "drift": 0,
+  "wrong_card": 0,
+  "missing": 0,
+  "unverified": 8
+ }
+}
