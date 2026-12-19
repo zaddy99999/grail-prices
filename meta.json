@@ -1,0 +1,299 @@
+{
+ "v": 1,
+ "generated_at": "2026-12-19T00:52:01Z",
+ "tcgcsv_updated": "2026-12-18T20:04:47+0000",
+ "scryfall_updated": "2026-12-18T22:06:38.470+00:00",
+ "games": {
+  "pokemon": {
+   "file": "prices/pokemon.json.gz",
+   "sha256": "6231751d05b55bb139105a38b63bcd4dbd4c908ad34bda736f14259d5d3d62e0",
+   "bytes": 325042,
+   "raw_bytes": 1512169,
+   "cards": 20677,
+   "built_at": "2026-12-19T00:52:25Z"
+  },
+  "mtg": {
+   "file": "prices/mtg.json.gz",
+   "sha256": "5e9d2cb8a852740f7099962338e9d322982a0f5bd2edd7f6a83a851b56138018",
+   "bytes": 541286,
+   "raw_bytes": 3492197,
+   "cards": 97399,
+   "built_at": "2026-12-19T01:07:37Z",
+   "cardmarket": {
+    "file": "prices/mtg.cardmarket.json.gz",
+    "sha256": "4cc8e57eeb6db09bbbf52853196992315cd1d314c709fec091dac08a6ef7f0b2",
+    "bytes": 400389,
+    "cards": 95082
+   }
+  },
+  "onepiece": {
+   "file": "prices/onepiece.json.gz",
+   "sha256": "60f4bde61a260cdb44d7103cb8c804c70ce1d5444a9d821b2ccdcad11e54e768",
+   "bytes": 68868,
+   "raw_bytes": 315836,
+   "cards": 7095,
+   "built_at": "2026-12-19T01:07:48Z"
+  },
+  "lorcana": {
+   "file": "prices/lorcana.json.gz",
+   "sha256": "4789556717df6b824ede82565233ecb1424d25492fc1ae177dd633c42656439e",
+   "bytes": 50181,
+   "raw_bytes": 263663,
+   "cards": 3607,
+   "built_at": "2026-12-19T01:07:50Z"
+  },
+  "yugioh": {
+   "file": "prices/yugioh.json.gz",
+   "sha256": "ffc5737a7d76d949dd9093485191745066febdee4e92905f15bc95fc6ace40dc",
+   "bytes": 498817,
+   "raw_bytes": 2810257,
+   "cards": 46673,
+   "built_at": "2026-12-19T01:08:57Z"
+  },
+  "dbfw": {
+   "file": "prices/dbfw.json.gz",
+   "sha256": "59fbcef9f0c9e17a305661283f65182b61c30ef7d84ef6e98bb63174b1d9cac4",
+   "bytes": 43768,
+   "raw_bytes": 209362,
+   "cards": 4301,
+   "built_at": "2026-12-19T01:09:03Z"
+  },
+  "gundam": {
+   "file": "prices/gundam.json.gz",
+   "sha256": "ccf12a0bdcf63b202a4b5359fdfcdbfc72026f41ed016d345baaac3d6559b3fd",
+   "bytes": 20464,
+   "raw_bytes": 101067,
+   "cards": 2192,
+   "built_at": "2026-12-19T01:09:06Z"
+  },
+  "swu": {
+   "file": "prices/swu.json.gz",
+   "sha256": "31bb36ea0b5b7ece09fbc1b5b8cfa6011d8217f2ce8fa4b6ca1bd6d996a0ca1e",
+   "bytes": 93696,
+   "raw_bytes": 464813,
+   "cards": 9479,
+   "built_at": "2026-12-19T01:09:10Z"
+  },
+  "digimon": {
+   "file": "prices/digimon.json.gz",
+   "sha256": "c1f1a78274deb19aaaf2d41c290d68a5c61540db14a9671237a751dc2d2b6028",
+   "bytes": 85457,
+   "raw_bytes": 411142,
+   "cards": 9454,
+   "built_at": "2026-12-19T01:09:21Z"
+  },
+  "fab": {
+   "file": "prices/fab.json.gz",
+   "sha256": "1c7615b316d0d781af149d619cab343f0c713040dd082c66f4bbdaa59f456f04",
+   "bytes": 144901,
+   "raw_bytes": 793871,
+   "cards": 10409,
+   "built_at": "2026-12-19T01:09:32Z"
+  },
+  "pokemonjp": {
+   "file": "prices/pokemonjp.json.gz",
+   "sha256": "445945976b436a02a12670d367e7ea2773c21f909a5b91a06a798b2941063a15",
+   "bytes": 261268,
+   "raw_bytes": 1350753,
+   "cards": 26580,
+   "built_at": "2026-12-19T01:10:19Z"
+  }
+ },
+ "fx": {
+  "base": "USD",
+  "date": "2026-12-18",
+  "rates": {
+   "ARS": 1622.94,
+   "AUD": 1.546,
+   "BRL": 5.6756,
+   "CAD": 1.4437,
+   "CHF": 0.86818,
+   "CLP": 1013.42,
+   "CNY": 6.7038,
+   "CZK": 22.889,
+   "DKK": 6.9839,
+   "EUR": 0.93423,
+   "GBP": 0.78146,
+   "HKD": 7.8352,
+   "HUF": 341.65,
+   "IDR": 18420.0,
+   "ILS": 3.3173,
+   "INR": 92.31,
+   "ISK": 127.43,
+   "JPY": 161.5,
+   "KRW": 1345.05,
+   "MXN": 19.9888,
+   "MYR": 4.186,
+   "NOK": 9.9963,
+   "NZD": 1.8674,
+   "PHP": 64.144,
+   "PLN": 4.1464,
+   "RON": 4.9979,
+   "SEK": 10.5409,
+   "SGD": 1.3017,
+   "THB": 34.2,
+   "TRY": 51.417,
+   "USD": 1.0,
+   "ZAR": 17.7201
+  }
+ },
+ "guard": {
+  "pokemon": {
+   "invert": 6,
+   "junk": 40,
+   "above_high": 5
+  },
+  "onepiece": {
+   "junk": 8
+  },
+  "yugioh": {
+   "junk": 68,
+   "above_high": 1
+  },
+  "dbfw": {
+   "junk": 10
+  },
+  "swu": {
+   "junk": 4
+  },
+  "digimon": {
+   "junk": 6
+  },
+  "fab": {
+   "junk": 12
+  },
+  "pokemonjp": {
+   "junk": 26,
+   "above_high": 15,
+   "invert": 182
+  }
+ },
+ "pokemon_match": {
+  "cards": 20811,
+  "matched": 20752,
+  "rate": 0.9972,
+  "sets": 177,
+  "sets_unmatched": 1,
+  "unmatched_sets_sample": [
+   "fut20"
+  ],
+  "edition_cards": 100,
+  "sets_other_line_primary": 0,
+  "priced": 20707,
+  "guard": {
+   "invert": 6,
+   "junk": 40,
+   "above_high": 5
+  }
+ },
+ "sealed": {
+  "pokemon": {
+   "file": "prices/pokemon.sealed.json.gz",
+   "sha256": "0624ea874469962185cdd63d529da9c86606a6a16f60404d2f7b1ab370362863",
+   "bytes": 29497,
+   "raw_bytes": 121773,
+   "products": 2251,
+   "built_at": "2026-12-19T01:10:20Z"
+  },
+  "onepiece": {
+   "file": "prices/onepiece.sealed.json.gz",
+   "sha256": "53cc6f1fce973539e2d4c57fc652afaf78b5aa2fd08b3f02959486f7ab5c971b",
+   "bytes": 6090,
+   "raw_bytes": 23490,
+   "products": 418,
+   "built_at": "2026-12-19T01:10:20Z"
+  },
+  "lorcana": {
+   "file": "prices/lorcana.sealed.json.gz",
+   "sha256": "96c14c2de076870ff8976f42221b563bc61fba825b4d44311124f1193bbf6bb4",
+   "bytes": 2768,
+   "raw_bytes": 10332,
+   "products": 180,
+   "built_at": "2026-12-19T01:10:20Z"
+  },
+  "yugioh": {
+   "file": "prices/yugioh.sealed.json.gz",
+   "sha256": "6fbb785f0596d6fb1ad880bba62edf6913f43ce0ee75f8e76e7eb414401d7e6d",
+   "bytes": 12056,
+   "raw_bytes": 53590,
+   "products": 953,
+   "built_at": "2026-12-19T01:10:20Z"
+  },
+  "dbfw": {
+   "file": "prices/dbfw.sealed.json.gz",
+   "sha256": "833c6713a7a7929c5aad416280b373cb48622bcb994f997677b6d12237cf7994",
+   "bytes": 2210,
+   "raw_bytes": 8469,
+   "products": 147,
+   "built_at": "2026-12-19T01:10:20Z"
+  },
+  "gundam": {
+   "file": "prices/gundam.sealed.json.gz",
+   "sha256": "0a6f1b73b7dae6cfbcd2ab179b9bc4b81dfb695c6e04140dfc97a7622571c792",
+   "bytes": 1609,
+   "raw_bytes": 5939,
+   "products": 106,
+   "built_at": "2026-12-19T01:10:20Z"
+  },
+  "swu": {
+   "file": "prices/swu.sealed.json.gz",
+   "sha256": "127d595aaaddef843da7bab2eca2302fdc293b79327eee292a911980c4821d11",
+   "bytes": 1754,
+   "raw_bytes": 6283,
+   "products": 110,
+   "built_at": "2026-12-19T01:10:20Z"
+  },
+  "digimon": {
+   "file": "prices/digimon.sealed.json.gz",
+   "sha256": "1a44b31cb1ba97362701aa182afcf210923f26e59a85e7baa908c5ae2818f4da",
+   "bytes": 4110,
+   "raw_bytes": 16155,
+   "products": 298,
+   "built_at": "2026-12-19T01:10:20Z"
+  },
+  "fab": {
+   "file": "prices/fab.sealed.json.gz",
+   "sha256": "0c4371b50a00b0b4777cc928c83a5c6d5241fb4d593edc469a39f98f3fc941d2",
+   "bytes": 3260,
+   "raw_bytes": 12487,
+   "products": 221,
+   "built_at": "2026-12-19T01:10:20Z"
+  },
+  "pokemonjp": {
+   "file": "prices/pokemonjp.sealed.json.gz",
+   "sha256": "238d4d75b2ab4ce3086103c10c660c5d05e395e6a73960b3d9added433086e6e",
+   "bytes": 3362,
+   "raw_bytes": 14039,
+   "products": 248,
+   "built_at": "2026-12-19T01:10:20Z"
+  }
+ },
+ "quarantine": {
+  "pokemon": {
+   "one_day_spike": 1,
+   "stuck_spike": 135
+  },
+  "onepiece": {
+   "stuck_spike": 1
+  },
+  "yugioh": {
+   "one_day_spike": 1,
+   "stuck_spike": 35
+  },
+  "dbfw": {
+   "stuck_spike": 5
+  },
+  "swu": {
+   "stuck_spike": 6
+  },
+  "digimon": {
+   "stuck_spike": 4
+  },
+  "fab": {
+   "stuck_spike": 5
+  },
+  "pokemonjp": {
+   "stuck_spike": 88
+  }
+ }
+}
