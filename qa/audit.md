@@ -1,7 +1,7 @@
 # Price feed gate 2026-12-25: PASS
 
 
-## Quarantined (270)
+## Quarantined (275)
 
 - pokemon base6-10 reverseHolofoil stuck_spike $549.0: weekly median 7-180d 156.79
 - pokemon base6-109 reverseHolofoil stuck_spike $225.0: weekly median 7-180d 54.12
@@ -13,17 +13,17 @@
 - pokemon bw8-134 holofoil stuck_spike $3010.39: weekly median 7-180d 725.00
 - pokemon bw9-31 reverseHolofoil stuck_spike $54.46: weekly median 7-180d 15.49
 - pokemon bwp-BW19 holofoil stuck_spike $95.67: weekly median 7-180d 8.12
-- pokemon col1-3 reverseHolofoil stuck_spike $38.96: weekly median 7-180d 11.75
+- pokemon col1-3 reverseHolofoil stuck_spike $44.4: weekly median 7-180d 11.75
 - pokemon col1-7 reverseHolofoil stuck_spike $250.0: weekly median 7-180d 31.10
 - pokemon col1-SL9 holofoil stuck_spike $698.99: weekly median 7-180d 225.00
 - pokemon dp2-5 reverseHolofoil one_day_spike $32.48: weekly median 7-180d 9.30
 - pokemon dp2-71 reverseHolofoil stuck_spike $26.12: weekly median 7-180d 5.52
 - pokemon dp2-93 reverseHolofoil stuck_spike $162.0: weekly median 7-180d 44.23
+- pokemon dp3-97 reverseHolofoil stuck_spike $32.64: weekly median 7-180d 2.25
 - pokemon dp4-79 reverseHolofoil stuck_spike $20.09: weekly median 7-180d 2.36
 - pokemon dp4-84 reverseHolofoil stuck_spike $24.99: weekly median 7-180d 6.99
 - pokemon dp6-11 reverseHolofoil stuck_spike $322.67: weekly median 7-180d 103.87
 - pokemon dp6-29 reverseHolofoil stuck_spike $139.99: weekly median 7-180d 29.34
-- pokemon dp6-82 reverseHolofoil stuck_spike $89.5: weekly median 7-180d 21.82
 - pokemon dp6-86 reverseHolofoil stuck_spike $24.93: weekly median 7-180d 3.93
 - pokemon dp7-17 reverseHolofoil stuck_spike $27.5: weekly median 7-180d 4.17
 - pokemon dp7-56 reverseHolofoil stuck_spike $40.0: weekly median 7-180d 10.66
@@ -77,6 +77,7 @@
 - pokemon ex4-66 reverseHolofoil stuck_spike $40.0: weekly median 7-180d 10.00
 - pokemon ex4-89 holofoil stuck_spike $1299.99: weekly median 7-180d 199.99
 - pokemon ex5-17 reverseHolofoil stuck_spike $46.97: weekly median 7-180d 5.71
+- pokemon ex5-4 reverseHolofoil stuck_spike $499.99: weekly median 7-180d 71.34
 - pokemon ex5-56 reverseHolofoil stuck_spike $28.18: weekly median 7-180d 6.99
 - pokemon ex6-113 holofoil stuck_spike $328.99: weekly median 7-180d 94.99
 - pokemon ex6-19 reverseHolofoil stuck_spike $45.15: weekly median 7-180d 9.97
@@ -120,6 +121,7 @@
 - pokemon hsp-HGSS02 holofoil stuck_spike $485.99: weekly median 7-180d 117.65
 - pokemon hsp-HGSS11 holofoil stuck_spike $129.67: weekly median 7-180d 35.60
 - pokemon mcd16-6 holofoil stuck_spike $55.23: weekly median 7-180d 14.00
+- pokemon neo4-108 1stEditionHolofoil stuck_spike $433.5: weekly median 7-180d 1399.95
 - pokemon np-11 normal stuck_spike $314.15: weekly median 7-180d 85.14
 - pokemon np-17 holofoil stuck_spike $77.75: weekly median 7-180d 19.92
 - pokemon np-40 holofoil stuck_spike $351.31: weekly median 7-180d 113.04
@@ -138,6 +140,7 @@
 - pokemon pop5-2 normal stuck_spike $394.75: weekly median 7-180d 113.30
 - pokemon ru1-12 normal stuck_spike $2997.81: weekly median 7-180d 280.48
 - onepiece op-483176 foil stuck_spike $19.0: weekly median 7-180d 59.15
+- onepiece op-710733 foil one_day_spike $32.59: weekly median 7-180d 182.50
 - yugioh ygo-156230 unlimited stuck_spike $50.0: weekly median 7-180d 9.63
 - yugioh ygo-200199 unlimited stuck_spike $245.82: weekly median 7-180d 41.65
 - yugioh ygo-201497 unlimited stuck_spike $83.47: weekly median 7-180d 7.00
@@ -157,6 +160,7 @@
 - yugioh ygo-33736 1stEdition stuck_spike $52.42: weekly median 7-180d 11.98
 - yugioh ygo-34591 1stEdition stuck_spike $4.88: weekly median 7-180d 31.91
 - yugioh ygo-452540 1stEdition stuck_spike $149.99: weekly median 7-180d 20.00
+- yugioh ygo-478829 unlimited stuck_spike $2.94: weekly median 7-180d 25.00
 - yugioh ygo-496815 limited stuck_spike $26.89: weekly median 7-180d 8.80
 - yugioh ygo-57792 1stEdition stuck_spike $43.14: weekly median 7-180d 134.81
 - yugioh ygo-58620 1stEdition stuck_spike $38.37: weekly median 7-180d 12.47
@@ -164,7 +168,7 @@
 - yugioh ygo-58813 1stEdition stuck_spike $28.0: weekly median 7-180d 4.98
 - yugioh ygo-60097 unlimited stuck_spike $26.97: weekly median 7-180d 7.96
 - yugioh ygo-637090 limited stuck_spike $29.88: weekly median 7-180d 103.68
-- yugioh ygo-708843 unlimited one_day_spike $12.63: weekly median 7-180d 48.80
+- yugioh ygo-708843 unlimited one_day_spike $11.5: weekly median 7-180d 48.80
 - yugioh ygo-77368 unlimited stuck_spike $29.99: weekly median 7-180d 6.11
 - yugioh ygo-77579 unlimited stuck_spike $30.0: weekly median 7-180d 9.99
 - yugioh ygo-77717 unlimited stuck_spike $30.0: weekly median 7-180d 7.75
@@ -172,12 +176,13 @@
 - yugioh ygo-80529 unlimited stuck_spike $20.0: weekly median 7-180d 5.84
 - yugioh ygo-80559 unlimited stuck_spike $40.0: weekly median 7-180d 9.55
 - yugioh ygo-81160 limited stuck_spike $49.61: weekly median 7-180d 13.38
-- yugioh ygo-94920 unlimited stuck_spike $26.47: weekly median 7-180d 1.95
+- yugioh ygo-94920 unlimited stuck_spike $24.28: weekly median 7-180d 1.95
 - dbfw dbfw-639764 normal stuck_spike $24.85: weekly median 7-180d 6.88
 - dbfw dbfw-641327 normal stuck_spike $40.0: weekly median 7-180d 7.22
 - dbfw dbfw-663217 holofoil stuck_spike $28.81: weekly median 7-180d 8.90
 - dbfw dbfw-663251 holofoil stuck_spike $29.25: weekly median 7-180d 9.74
 - dbfw dbfw-663273 holofoil stuck_spike $25.27: weekly median 7-180d 2.09
+- swu swu-628503 foil one_day_spike $54.64: weekly median 7-180d 181.67
 - swu swu-657039 foil stuck_spike $8.8: weekly median 7-180d 50.99
 - swu swu-657070 foil stuck_spike $20.58: weekly median 7-180d 5.00
 - swu swu-661812 foil stuck_spike $23.63: weekly median 7-180d 297.00
@@ -188,7 +193,6 @@
 - digimon dg-538074 foil stuck_spike $4.98: weekly median 7-180d 23.16
 - digimon dg-701630 foil stuck_spike $11.75: weekly median 7-180d 39.00
 - fab fab-225013 1stEditionColdFoil stuck_spike $1593.99: weekly median 7-180d 187.99
-- fab fab-225537 1stEditionColdFoil stuck_spike $1431.5: weekly median 7-180d 363.00
 - fab fab-225688 1stEditionColdFoil stuck_spike $1499.89: weekly median 7-180d 196.24
 - fab fab-267836 coldFoil stuck_spike $1.98: weekly median 7-180d 22.01
 - fab fab-584725 rainbowFoil stuck_spike $13.67: weekly median 7-180d 53.84
@@ -199,37 +203,33 @@
 - pokemonjp pkj-576262 unlimited stuck_spike $6.5: weekly median 7-180d 35.00
 - pokemonjp pkj-576306 unlimitedHolofoil stuck_spike $29.0: weekly median 7-180d 149.99
 - pokemonjp pkj-576433 unlimited stuck_spike $30.0: weekly median 7-180d 8.00
-- pokemonjp pkj-577015 normal stuck_spike $35.0: weekly median 7-180d 10.00
-- pokemonjp pkj-577027 normal stuck_spike $25.0: weekly median 7-180d 1.00
-- pokemonjp pkj-578515 holofoil stuck_spike $39.99: weekly median 7-180d 12.18
-- pokemonjp pkj-598080 holofoil stuck_spike $10.0: weekly median 7-180d 64.00
 
-## Spot check (25 Pokémon cards vs TCGplayer): match 19, drift 0, wrong_card 0, missing 0, unverified 6
+## Spot check (25 Pokémon cards vs TCGplayer): match 20, drift 0, wrong_card 0, missing 0, unverified 5
 
 | card | class | variant | feed | TCGplayer | TCGplayer product | our product |
 |---|---|---|---|---|---|---|
-| swshp-SWSH201 | match | holofoil | 3.32 | 3.32 | 268710 Espeon V - SWSH201 | 268710 Espeon V - SWSH201 |
-| swshp-SWSH202 | match | holofoil | 5.06 | 5.06 | 268711 Sylveon V - SWSH202 | 268711 Sylveon V - SWSH202 |
-| swshp-SWSH203 | unverified | None | None | None | None  | 268712 Umbreon V - SWSH203 |
-| swshp-SWSH204 | match | holofoil | 23.19 | 23.19 | 271837 Arceus V - SWSH204 | 271837 Arceus V - SWSH204 |
-| swshp-SWSH205 | unverified | None | None | None | None  | 273154 Hisuian Basculegion - SWSH205 |
-| swshp-SWSH206 | match | holofoil | 1.21 | 1.21 | 273155 Wyrdeer - SWSH206 | 273155 Wyrdeer - SWSH206 |
-| swshp-SWSH208 | match | holofoil | 1.09 | 1.09 | 273158 Magnezone - SWSH208 | 273158 Magnezone - SWSH208 |
-| swshp-SWSH211 | match | holofoil | 9.79 | 9.79 | 273588 Sylveon - SWSH211 | 273588 Sylveon - SWSH211 |
-| swshp-SWSH212 | match | holofoil | 5.44 | 5.44 | 273590 Eevee - SWSH212 | 273590 Eevee - SWSH212 |
-| swshp-SWSH213 | unverified | None | None | None | None  | 268306 Lucario V - SWSH213 |
-| swshp-SWSH214 | match | holofoil | 2.72 | 2.72 | 268304 Lucario VSTAR - SWSH214 | 268304 Lucario VSTAR - SWSH214 |
-| swshp-SWSH215 | match | holofoil | 1.52 | 1.52 | 268444 Morpeko V-Union - SWSH215 | 268444 Morpeko V-Union - SWSH215 |
-| swshp-SWSH216 | match | holofoil | 1.46 | 1.46 | 268445 Morpeko V-Union - SWSH216 | 268445 Morpeko V-Union - SWSH216 |
-| swshp-SWSH217 | match | holofoil | 1.7 | 1.7 | 268446 Morpeko V-Union - SWSH217 | 268446 Morpeko V-Union - SWSH217 |
-| swshp-SWSH218 | unverified | None | None | None | None  | 268447 Morpeko V-Union - SWSH218 |
-| swshp-SWSH223 | match | holofoil | 9.95 | 9.95 | 270718 Mewtwo V - SWSH223 | 270718 Mewtwo V - SWSH223 |
-| swshp-SWSH226 | unverified | None | None | None | None  | 270720 Spark - SWSH226 |
-| swshp-SWSH227 | match | holofoil | 1.83 | 1.83 | 270721 Blanche - SWSH227 | 270721 Blanche - SWSH227 |
-| swshp-SWSH228 | unverified | None | None | None | None  | 270722 Candela - SWSH228 |
-| swshp-SWSH229 | match | holofoil | 8.9 | 8.9 | 277040 Mewtwo V - SWSH229 | 277040 Mewtwo V - SWSH229 |
-| swshp-SWSH230 | match | holofoil | 25.74 | 25.74 | 270724 Radiant Eevee - SWSH230 | 270724 Radiant Eevee - SWSH230 |
-| swshp-SWSH231 | match | holofoil | 10.96 | 10.96 | 275828 Bulbasaur - SWSH231 | 275828 Bulbasaur - SWSH231 |
-| swshp-SWSH232 | match | holofoil | 20.42 | 20.42 | 275829 Charmander - SWSH232 | 275829 Charmander - SWSH232 |
-| swshp-SWSH233 | match | holofoil | 20.27 | 20.27 | 275830 Squirtle - SWSH233 | 275830 Squirtle - SWSH233 |
-| swshp-SWSH234 | match | holofoil | 5.42 | 5.42 | 277039 Pikachu - SWSH234 | 277039 Pikachu - SWSH234 |
+| xyp-XY29 | match | holofoil | 21.35 | 21.35 | 96392 Charizard EX - XY29 | 96392 Charizard EX - XY29 |
+| xyp-XY30 | match | holofoil | 14.56 | 14.56 | 96393 Blastoise EX - XY30 | 96393 Blastoise EX - XY30 |
+| xyp-XY31 | match | holofoil | 9.91 | 9.91 | 96394 Xerneas - XY31 | 96394 Xerneas - XY31 |
+| xyp-XY32 | match | holofoil | 8.46 | 8.46 | 96395 Yveltal - XY32 | 96395 Yveltal - XY32 |
+| xyp-XY33 | match | normal | 1.92 | 1.92 | 96396 Trevor - XY33 | 96396 Trevor - XY33 |
+| xyp-XY34 | match | holofoil | 42.69 | 42.69 | 96397 Metagross EX (Shiny) | 96397 Metagross EX (Shiny) |
+| xyp-XY35 | match | holofoil | 69.1 | 69.1 | 96398 M Metagross EX (Shiny) | 96398 M Metagross EX (Shiny) |
+| xyp-XY36 | match | holofoil | 5.94 | 5.94 | 96419 Treecko - XY36 | 96419 Treecko - XY36 |
+| xyp-XY37 | match | holofoil | 14.6 | 14.6 | 96420 Torchic - XY37 | 96420 Torchic - XY37 |
+| xyp-XY38 | match | holofoil | 20.93 | 20.93 | 96421 Mudkip - XY38 | 96421 Mudkip - XY38 |
+| xyp-XY39 | unverified | None | None | None | None  | 96413 Kingdra - XY39 (Prerelease) |
+| xyp-XY40 | match | holofoil | 94.68 | 94.68 | 96415 Ditto | 96415 Ditto |
+| xyp-XY41 | match | holofoil | 17.7 | 17.7 | 108591 Kyogre EX | 108591 Kyogre EX |
+| xyp-XY42 | unverified | None | None | None | None  | 108592 Groudon EX |
+| xyp-XY43 | unverified | None | None | None | None  | 96416 Diancie EX - XY43 |
+| xyp-XY44 | match | holofoil | 26.65 | 26.65 | 96417 M Diancie EX - XY44 | 96417 M Diancie EX - XY44 |
+| xyp-XY45 | match | holofoil | 4.2 | 4.2 | 96418 Gallade EX - XY45 | 96418 Gallade EX - XY45 |
+| xyp-XY46 | match | holofoil | 43.71 | 43.71 | 100503 Altaria - XY46 (Prerelease) | 100503 Altaria - XY46 (Prerelease) |
+| xyp-XY47 | match | holofoil | 6.41 | 6.41 | 100505 Heliolisk - XY47 | 100505 Heliolisk - XY47 |
+| xyp-XY48 | match | holofoil | 9.92 | 9.92 | 100506 Meowstic - XY48 | 100506 Meowstic - XY48 |
+| xyp-XY49 | match | holofoil | 8.2 | 8.2 | 100507 Regirock - XY49 | 100507 Regirock - XY49 |
+| xyp-XY50 | unverified | None | None | None | None  | 100508 Pangoro - XY50 |
+| xyp-XY51 | match | holofoil | 39.78 | 39.78 | 98732 Kyogre - XY51 | 98732 Kyogre - XY51 |
+| xyp-XY52 | unverified | None | None | None | None  | 98733 Groudon - XY52 |
+| xyp-XY53 | match | holofoil | 11.47 | 11.47 | 100509 Sceptile EX - XY53 | 100509 Sceptile EX - XY53 |

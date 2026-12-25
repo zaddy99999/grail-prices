@@ -89,7 +89,7 @@
    "id": "col1-3",
    "v": "reverseHolofoil",
    "reason": "stuck_spike",
-   "value": 38.96,
+   "value": 44.4,
    "detail": "weekly median 7-180d 11.75"
   },
   {
@@ -134,6 +134,14 @@
   },
   {
    "game": "pokemon",
+   "id": "dp3-97",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 32.64,
+   "detail": "weekly median 7-180d 2.25"
+  },
+  {
+   "game": "pokemon",
    "id": "dp4-79",
    "v": "reverseHolofoil",
    "reason": "stuck_spike",
@@ -163,14 +171,6 @@
    "reason": "stuck_spike",
    "value": 139.99,
    "detail": "weekly median 7-180d 29.34"
-  },
-  {
-   "game": "pokemon",
-   "id": "dp6-82",
-   "v": "reverseHolofoil",
-   "reason": "stuck_spike",
-   "value": 89.5,
-   "detail": "weekly median 7-180d 21.82"
   },
   {
    "game": "pokemon",
@@ -598,6 +598,14 @@
   },
   {
    "game": "pokemon",
+   "id": "ex5-4",
+   "v": "reverseHolofoil",
+   "reason": "stuck_spike",
+   "value": 499.99,
+   "detail": "weekly median 7-180d 71.34"
+  },
+  {
+   "game": "pokemon",
    "id": "ex5-56",
    "v": "reverseHolofoil",
    "reason": "stuck_spike",
@@ -942,6 +950,14 @@
   },
   {
    "game": "pokemon",
+   "id": "neo4-108",
+   "v": "1stEditionHolofoil",
+   "reason": "stuck_spike",
+   "value": 433.5,
+   "detail": "weekly median 7-180d 1399.95"
+  },
+  {
+   "game": "pokemon",
    "id": "np-11",
    "v": "normal",
    "reason": "stuck_spike",
@@ -1083,6 +1099,14 @@
    "reason": "stuck_spike",
    "value": 19.0,
    "detail": "weekly median 7-180d 59.15"
+  },
+  {
+   "game": "onepiece",
+   "id": "op-710733",
+   "v": "foil",
+   "reason": "one_day_spike",
+   "value": 32.59,
+   "detail": "weekly median 7-180d 182.50"
   },
   {
    "game": "yugioh",
@@ -1238,6 +1262,14 @@
   },
   {
    "game": "yugioh",
+   "id": "ygo-478829",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 2.94,
+   "detail": "weekly median 7-180d 25.00"
+  },
+  {
+   "game": "yugioh",
    "id": "ygo-496815",
    "v": "limited",
    "reason": "stuck_spike",
@@ -1297,7 +1329,7 @@
    "id": "ygo-708843",
    "v": "unlimited",
    "reason": "one_day_spike",
-   "value": 12.63,
+   "value": 11.5,
    "detail": "weekly median 7-180d 48.80"
   },
   {
@@ -1361,7 +1393,7 @@
    "id": "ygo-94920",
    "v": "unlimited",
    "reason": "stuck_spike",
-   "value": 26.47,
+   "value": 24.28,
    "detail": "weekly median 7-180d 1.95"
   },
   {
@@ -1403,6 +1435,14 @@
    "reason": "stuck_spike",
    "value": 25.27,
    "detail": "weekly median 7-180d 2.09"
+  },
+  {
+   "game": "swu",
+   "id": "swu-628503",
+   "v": "foil",
+   "reason": "one_day_spike",
+   "value": 54.64,
+   "detail": "weekly median 7-180d 181.67"
   },
   {
    "game": "swu",
@@ -1483,14 +1523,6 @@
    "reason": "stuck_spike",
    "value": 1593.99,
    "detail": "weekly median 7-180d 187.99"
-  },
-  {
-   "game": "fab",
-   "id": "fab-225537",
-   "v": "1stEditionColdFoil",
-   "reason": "stuck_spike",
-   "value": 1431.5,
-   "detail": "weekly median 7-180d 363.00"
   },
   {
    "game": "fab",
@@ -1667,6 +1699,14 @@
    "reason": "stuck_spike",
    "value": 30.0,
    "detail": "weekly median 7-180d 8.65"
+  },
+  {
+   "game": "pokemonjp",
+   "id": "pkj-601870",
+   "v": "unlimitedHolofoil",
+   "reason": "stuck_spike",
+   "value": 6.99,
+   "detail": "weekly median 7-180d 24.99"
   },
   {
    "game": "pokemonjp",
@@ -1950,6 +1990,14 @@
   },
   {
    "game": "pokemonjp",
+   "id": "pkj-612389",
+   "v": "unlimited",
+   "reason": "stuck_spike",
+   "value": 49.0,
+   "detail": "weekly median 7-180d 14.00"
+  },
+  {
+   "game": "pokemonjp",
    "id": "pkj-612397",
    "v": "1stEditionHolofoil",
    "reason": "stuck_spike",
@@ -2126,14 +2174,6 @@
   },
   {
    "game": "pokemonjp",
-   "id": "pkj-617444",
-   "v": "normal",
-   "reason": "stuck_spike",
-   "value": 120.57,
-   "detail": "weekly median 7-180d 27.98"
-  },
-  {
-   "game": "pokemonjp",
    "id": "pkj-635198",
    "v": "normal",
    "reason": "stuck_spike",
@@ -2167,286 +2207,286 @@
  ],
  "spotcheck": [
   {
-   "id": "swshp-SWSH201",
+   "id": "xyp-XY29",
    "class": "match",
    "variant": "holofoil",
-   "feed": 3.32,
-   "tcgplayer": 3.32,
-   "tcgplayer_pid": 268710,
-   "our_pid": 268710,
-   "tcgplayer_product": "Espeon V - SWSH201",
-   "our_product": "Espeon V - SWSH201"
+   "feed": 21.35,
+   "tcgplayer": 21.35,
+   "tcgplayer_pid": 96392,
+   "our_pid": 96392,
+   "tcgplayer_product": "Charizard EX - XY29",
+   "our_product": "Charizard EX - XY29"
   },
   {
-   "id": "swshp-SWSH202",
+   "id": "xyp-XY30",
    "class": "match",
    "variant": "holofoil",
-   "feed": 5.06,
-   "tcgplayer": 5.06,
-   "tcgplayer_pid": 268711,
-   "our_pid": 268711,
-   "tcgplayer_product": "Sylveon V - SWSH202",
-   "our_product": "Sylveon V - SWSH202"
+   "feed": 14.56,
+   "tcgplayer": 14.56,
+   "tcgplayer_pid": 96393,
+   "our_pid": 96393,
+   "tcgplayer_product": "Blastoise EX - XY30",
+   "our_product": "Blastoise EX - XY30"
   },
   {
-   "id": "swshp-SWSH203",
+   "id": "xyp-XY31",
+   "class": "match",
+   "variant": "holofoil",
+   "feed": 9.91,
+   "tcgplayer": 9.91,
+   "tcgplayer_pid": 96394,
+   "our_pid": 96394,
+   "tcgplayer_product": "Xerneas - XY31",
+   "our_product": "Xerneas - XY31"
+  },
+  {
+   "id": "xyp-XY32",
+   "class": "match",
+   "variant": "holofoil",
+   "feed": 8.46,
+   "tcgplayer": 8.46,
+   "tcgplayer_pid": 96395,
+   "our_pid": 96395,
+   "tcgplayer_product": "Yveltal - XY32",
+   "our_product": "Yveltal - XY32"
+  },
+  {
+   "id": "xyp-XY33",
+   "class": "match",
+   "variant": "normal",
+   "feed": 1.92,
+   "tcgplayer": 1.92,
+   "tcgplayer_pid": 96396,
+   "our_pid": 96396,
+   "tcgplayer_product": "Trevor - XY33",
+   "our_product": "Trevor - XY33"
+  },
+  {
+   "id": "xyp-XY34",
+   "class": "match",
+   "variant": "holofoil",
+   "feed": 42.69,
+   "tcgplayer": 42.69,
+   "tcgplayer_pid": 96397,
+   "our_pid": 96397,
+   "tcgplayer_product": "Metagross EX (Shiny)",
+   "our_product": "Metagross EX (Shiny)"
+  },
+  {
+   "id": "xyp-XY35",
+   "class": "match",
+   "variant": "holofoil",
+   "feed": 69.1,
+   "tcgplayer": 69.1,
+   "tcgplayer_pid": 96398,
+   "our_pid": 96398,
+   "tcgplayer_product": "M Metagross EX (Shiny)",
+   "our_product": "M Metagross EX (Shiny)"
+  },
+  {
+   "id": "xyp-XY36",
+   "class": "match",
+   "variant": "holofoil",
+   "feed": 5.94,
+   "tcgplayer": 5.94,
+   "tcgplayer_pid": 96419,
+   "our_pid": 96419,
+   "tcgplayer_product": "Treecko - XY36",
+   "our_product": "Treecko - XY36"
+  },
+  {
+   "id": "xyp-XY37",
+   "class": "match",
+   "variant": "holofoil",
+   "feed": 14.6,
+   "tcgplayer": 14.6,
+   "tcgplayer_pid": 96420,
+   "our_pid": 96420,
+   "tcgplayer_product": "Torchic - XY37",
+   "our_product": "Torchic - XY37"
+  },
+  {
+   "id": "xyp-XY38",
+   "class": "match",
+   "variant": "holofoil",
+   "feed": 20.93,
+   "tcgplayer": 20.93,
+   "tcgplayer_pid": 96421,
+   "our_pid": 96421,
+   "tcgplayer_product": "Mudkip - XY38",
+   "our_product": "Mudkip - XY38"
+  },
+  {
+   "id": "xyp-XY39",
    "class": "unverified",
    "variant": null,
    "feed": null,
    "tcgplayer": null,
    "tcgplayer_pid": null,
-   "our_pid": 268712,
+   "our_pid": 96413,
    "tcgplayer_product": null,
-   "our_product": "Umbreon V - SWSH203"
+   "our_product": "Kingdra - XY39 (Prerelease)"
   },
   {
-   "id": "swshp-SWSH204",
+   "id": "xyp-XY40",
    "class": "match",
    "variant": "holofoil",
-   "feed": 23.19,
-   "tcgplayer": 23.19,
-   "tcgplayer_pid": 271837,
-   "our_pid": 271837,
-   "tcgplayer_product": "Arceus V - SWSH204",
-   "our_product": "Arceus V - SWSH204"
+   "feed": 94.68,
+   "tcgplayer": 94.68,
+   "tcgplayer_pid": 96415,
+   "our_pid": 96415,
+   "tcgplayer_product": "Ditto",
+   "our_product": "Ditto"
   },
   {
-   "id": "swshp-SWSH205",
+   "id": "xyp-XY41",
+   "class": "match",
+   "variant": "holofoil",
+   "feed": 17.7,
+   "tcgplayer": 17.7,
+   "tcgplayer_pid": 108591,
+   "our_pid": 108591,
+   "tcgplayer_product": "Kyogre EX",
+   "our_product": "Kyogre EX"
+  },
+  {
+   "id": "xyp-XY42",
    "class": "unverified",
    "variant": null,
    "feed": null,
    "tcgplayer": null,
    "tcgplayer_pid": null,
-   "our_pid": 273154,
+   "our_pid": 108592,
    "tcgplayer_product": null,
-   "our_product": "Hisuian Basculegion - SWSH205"
+   "our_product": "Groudon EX"
   },
   {
-   "id": "swshp-SWSH206",
-   "class": "match",
-   "variant": "holofoil",
-   "feed": 1.21,
-   "tcgplayer": 1.21,
-   "tcgplayer_pid": 273155,
-   "our_pid": 273155,
-   "tcgplayer_product": "Wyrdeer - SWSH206",
-   "our_product": "Wyrdeer - SWSH206"
-  },
-  {
-   "id": "swshp-SWSH208",
-   "class": "match",
-   "variant": "holofoil",
-   "feed": 1.09,
-   "tcgplayer": 1.09,
-   "tcgplayer_pid": 273158,
-   "our_pid": 273158,
-   "tcgplayer_product": "Magnezone - SWSH208",
-   "our_product": "Magnezone - SWSH208"
-  },
-  {
-   "id": "swshp-SWSH211",
-   "class": "match",
-   "variant": "holofoil",
-   "feed": 9.79,
-   "tcgplayer": 9.79,
-   "tcgplayer_pid": 273588,
-   "our_pid": 273588,
-   "tcgplayer_product": "Sylveon - SWSH211",
-   "our_product": "Sylveon - SWSH211"
-  },
-  {
-   "id": "swshp-SWSH212",
-   "class": "match",
-   "variant": "holofoil",
-   "feed": 5.44,
-   "tcgplayer": 5.44,
-   "tcgplayer_pid": 273590,
-   "our_pid": 273590,
-   "tcgplayer_product": "Eevee - SWSH212",
-   "our_product": "Eevee - SWSH212"
-  },
-  {
-   "id": "swshp-SWSH213",
+   "id": "xyp-XY43",
    "class": "unverified",
    "variant": null,
    "feed": null,
    "tcgplayer": null,
    "tcgplayer_pid": null,
-   "our_pid": 268306,
+   "our_pid": 96416,
    "tcgplayer_product": null,
-   "our_product": "Lucario V - SWSH213"
+   "our_product": "Diancie EX - XY43"
   },
   {
-   "id": "swshp-SWSH214",
+   "id": "xyp-XY44",
    "class": "match",
    "variant": "holofoil",
-   "feed": 2.72,
-   "tcgplayer": 2.72,
-   "tcgplayer_pid": 268304,
-   "our_pid": 268304,
-   "tcgplayer_product": "Lucario VSTAR - SWSH214",
-   "our_product": "Lucario VSTAR - SWSH214"
+   "feed": 26.65,
+   "tcgplayer": 26.65,
+   "tcgplayer_pid": 96417,
+   "our_pid": 96417,
+   "tcgplayer_product": "M Diancie EX - XY44",
+   "our_product": "M Diancie EX - XY44"
   },
   {
-   "id": "swshp-SWSH215",
+   "id": "xyp-XY45",
    "class": "match",
    "variant": "holofoil",
-   "feed": 1.52,
-   "tcgplayer": 1.52,
-   "tcgplayer_pid": 268444,
-   "our_pid": 268444,
-   "tcgplayer_product": "Morpeko V-Union - SWSH215",
-   "our_product": "Morpeko V-Union - SWSH215"
+   "feed": 4.2,
+   "tcgplayer": 4.2,
+   "tcgplayer_pid": 96418,
+   "our_pid": 96418,
+   "tcgplayer_product": "Gallade EX - XY45",
+   "our_product": "Gallade EX - XY45"
   },
   {
-   "id": "swshp-SWSH216",
+   "id": "xyp-XY46",
    "class": "match",
    "variant": "holofoil",
-   "feed": 1.46,
-   "tcgplayer": 1.46,
-   "tcgplayer_pid": 268445,
-   "our_pid": 268445,
-   "tcgplayer_product": "Morpeko V-Union - SWSH216",
-   "our_product": "Morpeko V-Union - SWSH216"
+   "feed": 43.71,
+   "tcgplayer": 43.71,
+   "tcgplayer_pid": 100503,
+   "our_pid": 100503,
+   "tcgplayer_product": "Altaria - XY46 (Prerelease)",
+   "our_product": "Altaria - XY46 (Prerelease)"
   },
   {
-   "id": "swshp-SWSH217",
+   "id": "xyp-XY47",
    "class": "match",
    "variant": "holofoil",
-   "feed": 1.7,
-   "tcgplayer": 1.7,
-   "tcgplayer_pid": 268446,
-   "our_pid": 268446,
-   "tcgplayer_product": "Morpeko V-Union - SWSH217",
-   "our_product": "Morpeko V-Union - SWSH217"
+   "feed": 6.41,
+   "tcgplayer": 6.41,
+   "tcgplayer_pid": 100505,
+   "our_pid": 100505,
+   "tcgplayer_product": "Heliolisk - XY47",
+   "our_product": "Heliolisk - XY47"
   },
   {
-   "id": "swshp-SWSH218",
+   "id": "xyp-XY48",
+   "class": "match",
+   "variant": "holofoil",
+   "feed": 9.92,
+   "tcgplayer": 9.92,
+   "tcgplayer_pid": 100506,
+   "our_pid": 100506,
+   "tcgplayer_product": "Meowstic - XY48",
+   "our_product": "Meowstic - XY48"
+  },
+  {
+   "id": "xyp-XY49",
+   "class": "match",
+   "variant": "holofoil",
+   "feed": 8.2,
+   "tcgplayer": 8.2,
+   "tcgplayer_pid": 100507,
+   "our_pid": 100507,
+   "tcgplayer_product": "Regirock - XY49",
+   "our_product": "Regirock - XY49"
+  },
+  {
+   "id": "xyp-XY50",
    "class": "unverified",
    "variant": null,
    "feed": null,
    "tcgplayer": null,
    "tcgplayer_pid": null,
-   "our_pid": 268447,
+   "our_pid": 100508,
    "tcgplayer_product": null,
-   "our_product": "Morpeko V-Union - SWSH218"
+   "our_product": "Pangoro - XY50"
   },
   {
-   "id": "swshp-SWSH223",
+   "id": "xyp-XY51",
    "class": "match",
    "variant": "holofoil",
-   "feed": 9.95,
-   "tcgplayer": 9.95,
-   "tcgplayer_pid": 270718,
-   "our_pid": 270718,
-   "tcgplayer_product": "Mewtwo V - SWSH223",
-   "our_product": "Mewtwo V - SWSH223"
+   "feed": 39.78,
+   "tcgplayer": 39.78,
+   "tcgplayer_pid": 98732,
+   "our_pid": 98732,
+   "tcgplayer_product": "Kyogre - XY51",
+   "our_product": "Kyogre - XY51"
   },
   {
-   "id": "swshp-SWSH226",
+   "id": "xyp-XY52",
    "class": "unverified",
    "variant": null,
    "feed": null,
    "tcgplayer": null,
    "tcgplayer_pid": null,
-   "our_pid": 270720,
+   "our_pid": 98733,
    "tcgplayer_product": null,
-   "our_product": "Spark - SWSH226"
+   "our_product": "Groudon - XY52"
   },
   {
-   "id": "swshp-SWSH227",
+   "id": "xyp-XY53",
    "class": "match",
    "variant": "holofoil",
-   "feed": 1.83,
-   "tcgplayer": 1.83,
-   "tcgplayer_pid": 270721,
-   "our_pid": 270721,
-   "tcgplayer_product": "Blanche - SWSH227",
-   "our_product": "Blanche - SWSH227"
-  },
-  {
-   "id": "swshp-SWSH228",
-   "class": "unverified",
-   "variant": null,
-   "feed": null,
-   "tcgplayer": null,
-   "tcgplayer_pid": null,
-   "our_pid": 270722,
-   "tcgplayer_product": null,
-   "our_product": "Candela - SWSH228"
-  },
-  {
-   "id": "swshp-SWSH229",
-   "class": "match",
-   "variant": "holofoil",
-   "feed": 8.9,
-   "tcgplayer": 8.9,
-   "tcgplayer_pid": 277040,
-   "our_pid": 277040,
-   "tcgplayer_product": "Mewtwo V - SWSH229",
-   "our_product": "Mewtwo V - SWSH229"
-  },
-  {
-   "id": "swshp-SWSH230",
-   "class": "match",
-   "variant": "holofoil",
-   "feed": 25.74,
-   "tcgplayer": 25.74,
-   "tcgplayer_pid": 270724,
-   "our_pid": 270724,
-   "tcgplayer_product": "Radiant Eevee - SWSH230",
-   "our_product": "Radiant Eevee - SWSH230"
-  },
-  {
-   "id": "swshp-SWSH231",
-   "class": "match",
-   "variant": "holofoil",
-   "feed": 10.96,
-   "tcgplayer": 10.96,
-   "tcgplayer_pid": 275828,
-   "our_pid": 275828,
-   "tcgplayer_product": "Bulbasaur - SWSH231",
-   "our_product": "Bulbasaur - SWSH231"
-  },
-  {
-   "id": "swshp-SWSH232",
-   "class": "match",
-   "variant": "holofoil",
-   "feed": 20.42,
-   "tcgplayer": 20.42,
-   "tcgplayer_pid": 275829,
-   "our_pid": 275829,
-   "tcgplayer_product": "Charmander - SWSH232",
-   "our_product": "Charmander - SWSH232"
-  },
-  {
-   "id": "swshp-SWSH233",
-   "class": "match",
-   "variant": "holofoil",
-   "feed": 20.27,
-   "tcgplayer": 20.27,
-   "tcgplayer_pid": 275830,
-   "our_pid": 275830,
-   "tcgplayer_product": "Squirtle - SWSH233",
-   "our_product": "Squirtle - SWSH233"
-  },
-  {
-   "id": "swshp-SWSH234",
-   "class": "match",
-   "variant": "holofoil",
-   "feed": 5.42,
-   "tcgplayer": 5.42,
-   "tcgplayer_pid": 277039,
-   "our_pid": 277039,
-   "tcgplayer_product": "Pikachu - SWSH234",
-   "our_product": "Pikachu - SWSH234"
+   "feed": 11.47,
+   "tcgplayer": 11.47,
+   "tcgplayer_pid": 100509,
+   "our_pid": 100509,
+   "tcgplayer_product": "Sceptile EX - XY53",
+   "our_product": "Sceptile EX - XY53"
   }
  ],
  "spot_summary": {
-  "match": 19,
+  "match": 20,
   "drift": 0,
   "wrong_card": 0,
   "missing": 0,
-  "unverified": 6
+  "unverified": 5
  }
 }
